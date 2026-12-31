@@ -1,0 +1,44 @@
+{
+  "extensions": [
+    {
+      "id": "com.bcode.extension.rust",
+      "name": "Rust",
+      "version": "1.0.0",
+      "description": "Rust highlighting and a function snippet.",
+      "author": "B Code",
+      "download": "packages/com.bcode.extension.rust-1.0.0.bcext",
+      "sha256": "9aeea9a2b06e837ecbb0257c10ae4a4b3fcee9b398d6d1e0a51d6b79b3131d86",
+      "homepage": "https://github.com/adityagusain273/b-code-app"
+    },
+    {
+      "id": "com.bcode.extension.go",
+      "name": "Go",
+      "version": "1.0.0",
+      "description": "Go highlighting and a main snippet.",
+      "author": "B Code",
+      "download": "packages/com.bcode.extension.go-1.0.0.bcext",
+      "sha256": "3c44b2dd678b3202dba4c895e1ddaef724e312412c36fb9c4c1338c8a0bab1cd",
+      "homepage": "https://github.com/adityagusain273/b-code-app"
+    },
+    {
+      "id": "com.bcode.extension.kotlin",
+      "name": "Kotlin",
+      "version": "1.0.0",
+      "description": "Kotlin highlighting and a main function snippet.",
+      "author": "B Code",
+      "download": "packages/com.bcode.extension.kotlin-1.0.0.bcext",
+      "sha256": "a48f528cdf8a87985bdc91317fe347d433eb61aa23104217c23b9fbc94e612fb",
+      "homepage": "https://github.com/adityagusain273/b-code-app"
+    },
+    {
+      "id": "com.bcode.extension.rails",
+      "name": "Rails",
+      "version": "1.0.0",
+      "description": "A dark Rails theme for the editor.",
+      "author": "B Code",
+      "download": "packages/com.bcode.extension.rails-1.0.0.bcext",
+      "sha256": "5a815b8b54c0024f844013656cd0d1d29805d746d842061b2432286daef9daf8",
+      "homepage": "https://github.com/adityagusain273/b-code-app"
+    }
+  ]
+}
